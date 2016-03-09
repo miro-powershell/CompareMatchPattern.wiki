@@ -4,7 +4,7 @@ Little PowerShell module 'CompareMatchPattern' which contains just one function 
 
 Requires PowerShell 3.0 and above.
 
-Final and public version 1.0.0.0
+Version 1.0.0.0
 
 Feel free to download it, to test it and to use it to improve your productivity :)
 Don't hesitate to report me any potential bug or issue. I hope there is not any :)
